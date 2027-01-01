@@ -57,7 +57,7 @@ function Dashboard({ user, projects, activities, appState }) {
         <div className="dashboard-section">
           <h3>Active Projects</h3>
           <div className="project-cards">
-            {activeProjects.slice(0, 3).map((project) => (
+            {activeProjects.map((project) => (
               <div key={project.id} className="project-card-small">
                 <div className="project-card-header">
                   <h4>{project.name}</h4>
