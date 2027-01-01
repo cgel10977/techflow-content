@@ -12,7 +12,7 @@
     "completed": {
       "title": "Task completed",
       "body": "{userName} completed \"{taskName}\" in {projectName}.",
-      "action": "Go to project"
+      "action": "View project"
     },
     "overdue": {
       "title": "Task overdue",
@@ -39,7 +39,7 @@
     "archived": {
       "title": "Project archived",
       "body": "{userName} archived {projectName}. You can restore it from the archive at any time if you need to access your old tasks and files and documents and settings and team member configurations.",
-      "action": "Go to project"
+      "action": "View project"
     },
     "memberAdded": {
       "title": "New team member",
